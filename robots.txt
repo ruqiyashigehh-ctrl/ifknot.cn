@@ -1,2 +1,3 @@
+# 预发布阶段：禁止收录。正式上线时改为 Allow 并去掉页面的 noindex。
 User-agent: *
 Disallow: /
